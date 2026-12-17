@@ -394,4 +394,4 @@ rm -f /usr/local/bin/sing-box
 
 ---
 
-有问题欢迎到 [Issues](https://gitlab.com/zhifan999/Sing-Box-Plus/-/issues) 反馈，或发邮件到 rebeccalane27@gmail.com。
+有问题欢迎到 [Issues](https://github.com/Alvin9999-max/Sing-Box-Plus/issues) 反馈，或发邮件到 rebeccalane27@gmail.com。
