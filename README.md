@@ -51,11 +51,11 @@
 **安装 / 更新**（两条命令任选一条）
 
 ```bash
-wget -O sing-box-plus.sh https://gitlab.com/zhifan999/Sing-Box-Plus/-/raw/main/sing-box-plus.sh && chmod +x sing-box-plus.sh && bash sing-box-plus.sh
+wget -O sing-box-plus.sh https://raw.githubusercontent.com/Alvin9999-max/Sing-Box-Plus/refs/heads/main/sing-box-plus.sh && chmod +x sing-box-plus.sh && bash sing-box-plus.sh
 ```
 
 ```bash
-curl -fsSL -o sing-box-plus.sh https://gitlab.com/zhifan999/Sing-Box-Plus/-/raw/main/sing-box-plus.sh && chmod +x sing-box-plus.sh && bash sing-box-plus.sh
+curl -fsSL -o sing-box-plus.sh https://raw.githubusercontent.com/Alvin9999-max/Sing-Box-Plus/refs/heads/main/sing-box-plus.sh && chmod +x sing-box-plus.sh && bash sing-box-plus.sh
 ```
 
 首次运行选 `1) 安装/部署`，完成后会直接打印全部分享链接。之后输入 `bash sing-box-plus.sh` 进入管理菜单。
